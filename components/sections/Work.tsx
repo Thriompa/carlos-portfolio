@@ -19,14 +19,17 @@ export default function Work() {
     <section id="work" className="relative border-t border-border py-24 md:py-36">
       <div className="mx-auto max-w-[1320px] px-6 md:px-10">
         <div className="mb-14 flex flex-wrap items-end justify-between gap-6 md:mb-20">
-          <h2
-            className="font-display text-fg"
-            style={{ fontSize: 'clamp(2.1rem, 4vw, 3.6rem)', letterSpacing: '-0.02em' }}
-          >
-            Selected <span className="text-accent">work</span>
-          </h2>
+          <div>
+            <span className="text-sm text-muted">Full-Stack Development</span>
+            <h2
+              className="mt-6 font-display text-fg"
+              style={{ fontSize: 'clamp(2.1rem, 4vw, 3.6rem)', letterSpacing: '-0.02em' }}
+            >
+              I ship <span className="text-accent">whole products.</span>
+            </h2>
+          </div>
           <p className="max-w-xs text-base text-muted">
-            A recent build I designed, developed, and shipped on my own, front to back.
+            Designed, built, and launched by one person — front to back.
           </p>
         </div>
 

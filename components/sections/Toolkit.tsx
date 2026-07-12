@@ -7,7 +7,8 @@ const EASE = [0.19, 1, 0.22, 1] as const
 const groups: { label: string; items: string[] }[] = [
   { label: 'Frontend', items: ['React / Next.js', 'TypeScript', 'Tailwind CSS'] },
   { label: 'Backend', items: ['Node.js', 'Express.js', 'MongoDB'] },
-  { label: 'AI & Automation', items: ['Claude Code / Codex', 'n8n', 'Prompt Engineering'] },
+  { label: 'AI & Automation', items: ['n8n', 'Claude Code / Codex', 'Prompt Engineering'] },
+  { label: 'AI Video', items: ['ComfyUI', 'Seedance', 'ElevenLabs'] },
   { label: 'Ship it', items: ['GitHub', 'Vercel'] },
 ]
 
@@ -30,7 +31,7 @@ export default function Toolkit() {
           </p>
         </div>
 
-        <div className="grid grid-cols-1 gap-x-10 gap-y-12 border-t border-border pt-12 sm:grid-cols-2 lg:grid-cols-4">
+        <div className="grid grid-cols-1 gap-x-10 gap-y-12 border-t border-border pt-12 sm:grid-cols-2 lg:grid-cols-5">
           {groups.map((g, i) => (
             <motion.div
               key={g.label}

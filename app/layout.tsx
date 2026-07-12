@@ -17,28 +17,29 @@ const sans = Familjen_Grotesk({
 })
 
 export const metadata: Metadata = {
-  title: 'Carlos Mansour — Full-Stack Web Developer & AI Expert',
+  title: 'Carlos Mansour — Full-Stack Web Developer | AI Automation Specialist | AI Video Creator',
   description:
-    'Carlos Mansour is a full-stack web developer and AI expert in Dubai, building modern websites, AI-powered SaaS, landing pages, and automation workflows.',
+    "Hi, I'm Carlos. I build full-stack products, n8n AI automation workflows, and AI videos with any avatar — end to end, myself, from Dubai.",
   keywords: [
     'full-stack developer',
-    'web developer',
-    'AI expert',
-    'AI automation',
+    'AI automation specialist',
+    'AI video creator',
+    'n8n workflows',
+    'AI UGC ads',
     'Next.js developer',
-    'SaaS developer',
     'Dubai developer',
     'Carlos Mansour',
   ],
   authors: [{ name: 'Carlos Mansour' }],
   openGraph: {
-    title: 'Carlos Mansour — Full-Stack Web Developer & AI Expert',
-    description: 'Full-stack developer building modern websites, AI-powered SaaS, and automation workflows.',
+    title: 'Carlos Mansour — Full-Stack Web Developer | AI Automation Specialist | AI Video Creator',
+    description: "Hi, I'm Carlos. Full-stack products, AI automations, and AI videos — built end to end, myself.",
     type: 'website',
   },
 }
 
-const themeScript = `(function(){try{if(localStorage.getItem('theme')==='dark'){document.documentElement.classList.add('dark')}}catch(e){}})()`
+// dark is the main mode; light only if the visitor chose it
+const themeScript = `(function(){try{if(localStorage.getItem('theme')!=='light'){document.documentElement.classList.add('dark')}}catch(e){document.documentElement.classList.add('dark')}})()`
 
 export default function RootLayout({ children }: { children: React.ReactNode }) {
   return (

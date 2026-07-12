@@ -7,10 +7,10 @@ import { motion, AnimatePresence } from 'framer-motion'
 import ThemeToggle from '@/components/ui/theme-toggle'
 
 const links = [
-  { label: 'About', href: '#about' },
-  { label: 'Expertise', href: '#expertise' },
-  { label: 'Toolkit', href: '#toolkit' },
+  { label: 'Automation', href: '#automation' },
+  { label: 'AI Video', href: '#video' },
   { label: 'Work', href: '#work' },
+  { label: 'About', href: '#about' },
   { label: 'Contact', href: '#contact' },
 ]
 
