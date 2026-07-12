@@ -17,7 +17,7 @@ const sans = Familjen_Grotesk({
 })
 
 export const metadata: Metadata = {
-  title: 'Carlos Mansour — Full-Stack Web Developer | AI Automation Specialist | AI Video Creator',
+  title: 'Carlos Mansour | Full-Stack Web Developer | AI Automation Specialist | AI Video Creator',
   description:
     "Hi, I'm Carlos. I build full-stack products, n8n AI automation workflows, and AI videos with any avatar. End to end, myself, from Dubai.",
   keywords: [
@@ -32,7 +32,7 @@ export const metadata: Metadata = {
   ],
   authors: [{ name: 'Carlos Mansour' }],
   openGraph: {
-    title: 'Carlos Mansour — Full-Stack Web Developer | AI Automation Specialist | AI Video Creator',
+    title: 'Carlos Mansour | Full-Stack Web Developer | AI Automation Specialist | AI Video Creator',
     description: "Hi, I'm Carlos. Full-stack products, AI automations, and AI videos, built end to end, myself.",
     type: 'website',
   },
