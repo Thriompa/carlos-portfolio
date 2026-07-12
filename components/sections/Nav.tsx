@@ -4,7 +4,6 @@ import { useEffect, useState } from 'react'
 import { cn } from '@/lib/utils'
 import { X, Menu } from 'lucide-react'
 import { motion, AnimatePresence } from 'framer-motion'
-import ThemeToggle from '@/components/ui/theme-toggle'
 
 const links = [
   { label: 'About', href: '#about' },
@@ -60,11 +59,9 @@ export default function Nav() {
                 <span className="absolute -bottom-1 left-0 h-px w-full origin-left scale-x-0 bg-accent transition-transform duration-300 ease-editorial group-hover:scale-x-100" />
               </a>
             ))}
-            <ThemeToggle />
           </div>
 
           <div className="flex items-center gap-3 md:hidden">
-            <ThemeToggle />
             <button
               onClick={() => setOpen(true)}
               aria-label="Open menu"

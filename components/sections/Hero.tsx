@@ -108,7 +108,7 @@ export default function Hero() {
             hidden: { opacity: 0, y: 28, rotate: 0 },
             visible: { opacity: 1, y: 0, rotate: 2, transition: { duration: 0.9, ease: EASE } },
           }}
-          className="relative mx-auto w-full max-w-[280px] md:max-w-[340px]"
+          className="relative mx-auto w-full max-w-[320px] md:max-w-[400px]"
         >
           <div className="overflow-hidden rounded-2xl border border-border">
             <Image
@@ -118,7 +118,7 @@ export default function Hero() {
               height={1440}
               priority
               className="h-auto w-full object-cover"
-              sizes="(max-width: 768px) 70vw, 340px"
+              sizes="(max-width: 768px) 80vw, 400px"
             />
           </div>
         </motion.figure>

@@ -26,7 +26,7 @@ export default function Languages() {
             </h2>
           </div>
           <p className="max-w-xs text-base text-muted">
-            Useful when a brand, its audience, or its copy does not live in English alone.
+            Handy when your customers don&apos;t all speak English.
           </p>
         </div>
 

@@ -19,7 +19,7 @@ const sans = Familjen_Grotesk({
 export const metadata: Metadata = {
   title: 'Carlos Mansour — Full-Stack Web Developer | AI Automation Specialist | AI Video Creator',
   description:
-    "Hi, I'm Carlos. I build full-stack products, n8n AI automation workflows, and AI videos with any avatar — end to end, myself, from Dubai.",
+    "Hi, I'm Carlos. I build full-stack products, n8n AI automation workflows, and AI videos with any avatar. End to end, myself, from Dubai.",
   keywords: [
     'full-stack developer',
     'AI automation specialist',
@@ -33,20 +33,14 @@ export const metadata: Metadata = {
   authors: [{ name: 'Carlos Mansour' }],
   openGraph: {
     title: 'Carlos Mansour — Full-Stack Web Developer | AI Automation Specialist | AI Video Creator',
-    description: "Hi, I'm Carlos. Full-stack products, AI automations, and AI videos — built end to end, myself.",
+    description: "Hi, I'm Carlos. Full-stack products, AI automations, and AI videos, built end to end, myself.",
     type: 'website',
   },
 }
 
-// dark is the main mode; light only if the visitor chose it
-const themeScript = `(function(){try{if(localStorage.getItem('theme')!=='light'){document.documentElement.classList.add('dark')}}catch(e){document.documentElement.classList.add('dark')}})()`
-
 export default function RootLayout({ children }: { children: React.ReactNode }) {
   return (
-    <html lang="en" suppressHydrationWarning className={`${display.variable} ${sans.variable}`}>
-      <head>
-        <script dangerouslySetInnerHTML={{ __html: themeScript }} />
-      </head>
+    <html lang="en" className={`${display.variable} ${sans.variable}`}>
       <body className="font-sans bg-bg text-fg antialiased">
         <MotionConfig reducedMotion="user">{children}</MotionConfig>
       </body>

@@ -5,6 +5,15 @@ import { motion } from 'framer-motion'
 
 const EASE = [0.19, 1, 0.22, 1] as const
 
+const group = {
+  hidden: {},
+  show: { transition: { staggerChildren: 0.12 } },
+}
+const item = {
+  hidden: { opacity: 0, y: 26 },
+  show: { opacity: 1, y: 0, transition: { duration: 0.75, ease: EASE } },
+}
+
 export default function AiAutomation() {
   return (
     <section id="automation" className="border-t border-border py-24 md:py-36">
@@ -12,23 +21,26 @@ export default function AiAutomation() {
         <div className="grid items-center gap-12 md:grid-cols-[1.3fr_1fr] md:gap-16">
           {/* text — short, on purpose */}
           <motion.div
-            initial={{ opacity: 0, y: 24 }}
-            whileInView={{ opacity: 1, y: 0 }}
+            variants={group}
+            initial="hidden"
+            whileInView="show"
             viewport={{ once: true, margin: '-80px' }}
-            transition={{ duration: 0.8, ease: EASE }}
           >
-            <span className="text-sm text-muted">AI Automation</span>
-            <h2
+            <motion.span variants={item} className="block text-sm text-muted">
+              AI Automation
+            </motion.span>
+            <motion.h2
+              variants={item}
               className="mt-6 font-display text-fg"
               style={{ fontSize: 'clamp(2.1rem, 4vw, 3.6rem)', lineHeight: 1.05, letterSpacing: '-0.02em' }}
             >
               Work that does <span className="text-accent">itself.</span>
-            </h2>
-            <p className="mt-6 max-w-md text-lg leading-relaxed text-muted">
-              I build n8n AI automation workflows for just about anything. Tell me the job you&apos;re
-              sick of doing — chasing leads, sorting your inbox, pulling reports — and I&apos;ll wire
-              it up so it happens on its own.
-            </p>
+            </motion.h2>
+            <motion.p variants={item} className="mt-6 max-w-md text-lg leading-relaxed text-muted">
+              I build n8n AI automation workflows for just about anything. Name the job you&apos;re
+              sick of doing, and I&apos;ll make it run on its own: leads chased, inbox sorted,
+              reports pulled, while you do something better.
+            </motion.p>
           </motion.div>
 
           {/* the proof */}
@@ -37,7 +49,7 @@ export default function AiAutomation() {
             whileInView={{ opacity: 1, y: 0, rotate: 2 }}
             viewport={{ once: true, margin: '-80px' }}
             transition={{ duration: 0.9, delay: 0.1, ease: EASE }}
-            className="mx-auto w-full max-w-[240px] overflow-hidden rounded-2xl border border-border md:max-w-[280px]"
+            className="mx-auto w-full max-w-[300px] overflow-hidden rounded-2xl border border-border md:max-w-[340px]"
           >
             <Image
               src="/me/n8n-workflow.png"
@@ -46,7 +58,7 @@ export default function AiAutomation() {
               height={1448}
               loading="lazy"
               className="h-auto w-full"
-              sizes="(max-width: 768px) 60vw, 280px"
+              sizes="(max-width: 768px) 75vw, 340px"
             />
           </motion.div>
         </div>

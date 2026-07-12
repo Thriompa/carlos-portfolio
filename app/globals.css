@@ -2,30 +2,19 @@
 @tailwind components;
 @tailwind utilities;
 
-/* MONOGRAPH — light is default (a printed art book). .dark overrides. */
+/* MONOGRAPH — dark only. Espresso near-black, warm porcelain ink. */
 :root {
-  --c-bg: 233 233 228;       /* cool porcelain paper, NOT warm cream */
-  --c-fg: 26 23 21;          /* near-black warm ink */
-  --c-muted: 104 100 94;     /* slate-taupe */
-  --c-accent: 179 38 26;     /* deep lacquer red */
-  --c-on-accent: 240 238 232;
-  --c-card: 243 242 238;
-  --c-border: 211 210 203;
-  --c-surface: 28 25 22;     /* espresso anchor */
-  --grain: 0.03;
-  --ease: cubic-bezier(0.19, 1, 0.22, 1);
-}
-
-.dark {
+  color-scheme: dark;
   --c-bg: 25 22 20;          /* espresso near-black */
   --c-fg: 234 231 224;       /* warm porcelain */
   --c-muted: 156 150 140;
-  --c-accent: 232 84 60;     /* brighter red for dark */
+  --c-accent: 232 84 60;     /* lacquer red, tuned for dark */
   --c-on-accent: 22 18 16;
   --c-card: 36 32 29;
   --c-border: 58 53 48;
   --c-surface: 16 14 12;
   --grain: 0.04;
+  --ease: cubic-bezier(0.19, 1, 0.22, 1);
 }
 
 * { box-sizing: border-box; margin: 0; padding: 0; }

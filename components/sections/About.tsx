@@ -25,15 +25,15 @@ export default function About() {
           className="mt-8 max-w-4xl font-display text-fg"
           style={{ fontSize: 'clamp(1.9rem, 3.6vw, 3.2rem)', lineHeight: 1.12, letterSpacing: '-0.02em' }}
         >
-          One idea in, a working system out. Design, code, AI, launch —
+          One idea in, a working system out. Design, code, AI, launch,
           <span className="text-accent"> all from the same hands.</span>
         </motion.blockquote>
 
         <div className="mt-14 grid gap-12 md:grid-cols-[1.4fr_1fr] md:gap-20">
           <p className="max-w-xl text-lg leading-relaxed text-muted">
             I taught myself to build, and in the last two years I&apos;ve shipped SaaS products,
-            landing pages, automations and AI tools people actually use. Because nothing gets handed
-            off, nothing gets lost — and I get to sweat the parts most people rush: the timing, the
+            landing pages, automations and AI tools people actually use. Nothing gets handed off,
+            so nothing gets lost. And I get to sweat the parts most people rush: the timing, the
             empty states, the last five percent.
           </p>
 

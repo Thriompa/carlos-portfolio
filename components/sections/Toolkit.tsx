@@ -8,7 +8,7 @@ const groups: { label: string; items: string[] }[] = [
   { label: 'Frontend', items: ['React / Next.js', 'TypeScript', 'Tailwind CSS'] },
   { label: 'Backend', items: ['Node.js', 'Express.js', 'MongoDB'] },
   { label: 'AI & Automation', items: ['n8n', 'Claude Code / Codex', 'Prompt Engineering'] },
-  { label: 'AI Video', items: ['ComfyUI', 'Seedance', 'ElevenLabs'] },
+  { label: 'AI Video', items: ['ComfyUI', 'Higgsfield', 'Seedance', 'Grok', 'ElevenLabs'] },
   { label: 'Ship it', items: ['GitHub', 'Vercel'] },
 ]
 

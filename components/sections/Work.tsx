@@ -29,7 +29,7 @@ export default function Work() {
             </h2>
           </div>
           <p className="max-w-xs text-base text-muted">
-            Designed, built, and launched by one person — front to back.
+            Designed, built, and launched by one person, front to back.
           </p>
         </div>
 
@@ -67,17 +67,23 @@ export default function Work() {
             </div>
 
             {/* image */}
-            <div className="overflow-hidden rounded-xl border border-border">
+            <motion.div
+              initial={{ opacity: 0, scale: 1.06 }}
+              whileInView={{ opacity: 1, scale: 1 }}
+              viewport={{ once: true, margin: '-60px' }}
+              transition={{ duration: 0.9, ease: EASE }}
+              className="overflow-hidden rounded-xl border border-border"
+            >
               <Image
                 src={featured.image}
-                alt="HireCheck — AI freelancer vetting tool"
+                alt="HireCheck, the AI freelancer vetting tool"
                 width={1709}
                 height={936}
                 loading="lazy"
                 className="h-auto w-full transition-transform duration-700 ease-editorial group-hover:scale-[1.02]"
                 sizes="(max-width: 768px) 90vw, 700px"
               />
-            </div>
+            </motion.div>
           </div>
         </motion.a>
       </div>
