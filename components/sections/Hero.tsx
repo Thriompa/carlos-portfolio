@@ -86,10 +86,10 @@ export default function Hero() {
 
           <motion.div variants={rise} className="mt-10 flex flex-wrap items-center gap-x-8 gap-y-4">
             <a
-              href="#contact"
+              href="#book"
               className="group inline-flex items-center gap-2 rounded-full bg-fg px-7 py-3.5 text-sm font-medium text-bg transition-transform duration-300 ease-editorial hover:-translate-y-0.5"
             >
-              Get in touch
+              Book a call
               <ArrowRight className="h-4 w-4 transition-transform duration-300 group-hover:translate-x-1" />
             </a>
             <a href="#fullstack" className="group inline-flex items-center text-sm font-medium text-fg">

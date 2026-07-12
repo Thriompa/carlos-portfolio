@@ -8,6 +8,7 @@ import AiVideo from '@/components/sections/AiVideo'
 import Work from '@/components/sections/Work'
 import Toolkit from '@/components/sections/Toolkit'
 import Languages from '@/components/sections/Languages'
+import BookCall from '@/components/sections/BookCall'
 import Contact from '@/components/sections/Contact'
 
 export default function Home() {
@@ -23,6 +24,7 @@ export default function Home() {
       <Work />
       <Toolkit />
       <Languages />
+      <BookCall />
       <Contact />
     </main>
   )

@@ -14,6 +14,15 @@ const item = {
   show: { opacity: 1, y: 0, transition: { duration: 0.75, ease: EASE } },
 }
 
+// left → right. Every card is the SAME size (height = container, width from aspect),
+// object-cover so no frame ends up longer than the others. Middle sits highest.
+const frames = [
+  { src: '/me/video-yt.png', alt: 'AI YouTube video frame', left: '0%', top: '5%', rotate: -5, z: 10, delay: 0 },
+  { src: '/me/video-4.jpeg', alt: 'AI video frame', left: '18%', top: '0%', rotate: -2, z: 20, delay: 0.12 },
+  { src: '/me/video-ugc.png', alt: 'AI UGC ad frame', left: '36%', top: '7%', rotate: 2, z: 30, delay: 0.24 },
+  { src: '/me/video-product.jpg', alt: 'AI product shot frame', left: '54%', top: '13%', rotate: 5, z: 15, delay: 0.36 },
+]
+
 export default function AiVideo() {
   return (
     <section id="video" className="border-t border-border py-24 md:py-36">
@@ -41,65 +50,28 @@ export default function AiVideo() {
           </motion.p>
         </motion.div>
 
-        {/* three frames in a loose row: middle sits highest and on top, the others dip a little.
-            1 and 2 barely overlap; 3 sits a touch apart. Widths are % so it scales on mobile. */}
-        <div className="relative mx-auto mt-16 w-full max-w-[1100px]">
-          {/* left frame */}
-          <motion.div
-            initial={{ opacity: 0, y: 36, rotate: 0 }}
-            whileInView={{ opacity: 1, y: 0, rotate: -3 }}
-            viewport={{ once: true, margin: '-80px' }}
-            transition={{ duration: 0.8, ease: EASE }}
-            className="absolute left-0 top-[6%] z-20 w-[44%] sm:w-[33%]"
-          >
-            <Image
-              src="/me/video-yt.png"
-              alt="AI YouTube video frame"
-              width={1080}
-              height={1440}
-              loading="lazy"
-              className="h-auto w-full rounded-2xl shadow-2xl"
-              sizes="(max-width: 768px) 33vw, 360px"
-            />
-          </motion.div>
-
-          {/* middle frame — in flow (sets the height), highest and on top of everything */}
-          <motion.div
-            initial={{ opacity: 0, y: 36 }}
-            whileInView={{ opacity: 1, y: 0 }}
-            viewport={{ once: true, margin: '-80px' }}
-            transition={{ duration: 0.8, delay: 0.14, ease: EASE }}
-            className="relative z-30 ml-[28%] w-[44%] sm:ml-[32%] sm:w-[33%]"
-          >
-            <Image
-              src="/me/video-ugc.png"
-              alt="AI UGC ad frame"
-              width={1080}
-              height={1440}
-              loading="lazy"
-              className="h-auto w-full rounded-2xl shadow-2xl"
-              sizes="(max-width: 768px) 33vw, 360px"
-            />
-          </motion.div>
-
-          {/* right frame */}
-          <motion.div
-            initial={{ opacity: 0, y: 36, rotate: 0 }}
-            whileInView={{ opacity: 1, y: 0, rotate: 3 }}
-            viewport={{ once: true, margin: '-80px' }}
-            transition={{ duration: 0.8, delay: 0.28, ease: EASE }}
-            className="absolute left-[56%] top-[12%] z-10 w-[44%] sm:left-[66%] sm:w-[33%]"
-          >
-            <Image
-              src="/me/video-product.jpg"
-              alt="AI product shot frame"
-              width={1080}
-              height={1440}
-              loading="lazy"
-              className="h-auto w-full rounded-2xl shadow-2xl"
-              sizes="(max-width: 768px) 33vw, 360px"
-            />
-          </motion.div>
+        {/* uniform card fan */}
+        <div className="relative mx-auto mt-16 h-[clamp(200px,40vw,440px)] w-full max-w-[1080px]">
+          {frames.map((f) => (
+            <motion.div
+              key={f.src}
+              initial={{ opacity: 0, y: 40, rotate: 0 }}
+              whileInView={{ opacity: 1, y: 0, rotate: f.rotate }}
+              viewport={{ once: true, margin: '-80px' }}
+              transition={{ duration: 0.8, delay: f.delay, ease: EASE }}
+              className="absolute aspect-[4/5] h-[82%] overflow-hidden rounded-2xl border border-border shadow-2xl"
+              style={{ left: f.left, top: f.top, zIndex: f.z }}
+            >
+              <Image
+                src={f.src}
+                alt={f.alt}
+                fill
+                loading="lazy"
+                className="object-cover"
+                sizes="(max-width: 768px) 34vw, 300px"
+              />
+            </motion.div>
+          ))}
         </div>
       </div>
     </section>
