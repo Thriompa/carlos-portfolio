@@ -19,8 +19,8 @@ const item = {
 const frames = [
   { src: '/me/video-yt.png', alt: 'AI YouTube video frame', left: '0%', top: '6%', h: '82%', rotate: -5, z: 10, delay: 0 },
   { src: '/me/video-4.jpeg', alt: 'AI video frame', left: '18%', top: '2%', h: '82%', rotate: -2, z: 20, delay: 0.12 },
-  { src: '/me/video-ugc.png', alt: 'AI UGC ad frame', left: '38%', top: '-2%', h: '90%', rotate: 2, z: 30, delay: 0.24 },
-  { src: '/me/video-product.jpg', alt: 'AI product shot frame', left: '55%', top: '4%', h: '82%', rotate: 5, z: 15, delay: 0.36 },
+  { src: '/me/video-ugc.png', alt: 'AI UGC ad frame', left: '38%', top: '1%', h: '86%', rotate: 2, z: 30, delay: 0.24 },
+  { src: '/me/video-product.jpg', alt: 'AI product shot frame', left: '59%', top: '4%', h: '82%', rotate: 5, z: 15, delay: 0.36 },
 ]
 
 export default function AiVideo() {

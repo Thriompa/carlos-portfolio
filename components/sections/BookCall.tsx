@@ -23,6 +23,7 @@ export default function BookCall() {
       firstName: fd.get('firstName'),
       lastName: fd.get('lastName'),
       email: fd.get('email'),
+      preferredTime: fd.get('preferredTime'),
       reason: fd.get('reason'),
       company: fd.get('company'), // honeypot
     }
@@ -119,6 +120,19 @@ export default function BookCall() {
                   Email
                 </label>
                 <input id="email" name="email" type="email" required maxLength={120} placeholder="jane@company.com" className={field} />
+              </div>
+
+              <div className="mt-4">
+                <label htmlFor="preferredTime" className="mb-2 block text-sm text-muted">
+                  A time that works for you <span className="text-muted/70">(UAE time, GMT+4)</span>
+                </label>
+                <input
+                  id="preferredTime"
+                  name="preferredTime"
+                  type="datetime-local"
+                  required
+                  className={`${field} [color-scheme:dark]`}
+                />
               </div>
 
               <div className="mt-4">
