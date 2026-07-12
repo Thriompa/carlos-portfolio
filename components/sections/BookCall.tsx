@@ -131,7 +131,7 @@ export default function BookCall() {
                   name="preferredTime"
                   type="datetime-local"
                   required
-                  className={`${field} [color-scheme:dark]`}
+                  className={`${field} block w-full min-w-0 max-w-full appearance-none [color-scheme:dark]`}
                 />
               </div>
 

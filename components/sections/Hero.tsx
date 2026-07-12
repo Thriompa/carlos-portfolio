@@ -111,12 +111,12 @@ export default function Hero() {
             hidden: { opacity: 0, y: 28, rotate: 0 },
             visible: { opacity: 1, y: 0, rotate: 2, transition: { duration: 0.9, ease: EASE } },
           }}
-          className="relative mx-auto w-full max-w-[320px] md:max-w-[400px]"
+          className="relative mx-auto w-full max-w-[260px] sm:max-w-[300px] md:max-w-[400px]"
         >
           <div className="overflow-hidden rounded-2xl border border-border">
             <Image
               src="/me/headshot.png"
-              alt="Carlos Mansour"
+              alt="Carlos Mansour, full-stack developer in Dubai"
               width={1080}
               height={1440}
               priority
