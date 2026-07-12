@@ -27,12 +27,12 @@ export default function Contact() {
         >
           Have a project in mind?
           <br />
-          <span className="text-accent">Let us talk about it.</span>
+          <span className="text-accent">Let&apos;s talk.</span>
         </motion.h2>
 
         <p className="mt-8 max-w-xl text-lg leading-relaxed text-muted">
-          Tell me what you are building. I reply to everything, and I will be honest about whether
-          I am the right person for it. You can also grab my CV below.
+          Tell me what you&apos;re building. I reply to everything, and I&apos;ll be straight with
+          you about whether I&apos;m the right fit. My CV is below if you want it.
         </p>
 
         <a

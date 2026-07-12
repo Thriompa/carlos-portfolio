@@ -31,19 +31,8 @@ export default function Hero() {
       >
         {/* left — me */}
         <div>
-          <motion.div
-            variants={rise}
-            className="mb-8 flex flex-wrap items-center gap-x-5 gap-y-2 text-sm text-muted"
-          >
-            <span>Dubai, UAE</span>
-            <span className="h-3 w-px bg-border" />
-            <span className="flex items-center gap-2">
-              <span className="relative flex h-1.5 w-1.5">
-                <span className="absolute inline-flex h-full w-full animate-ping rounded-full bg-green-500 opacity-60" />
-                <span className="relative inline-flex h-1.5 w-1.5 rounded-full bg-green-500" />
-              </span>
-              Available for select projects
-            </span>
+          <motion.div variants={rise} className="mb-8 text-sm text-muted">
+            Dubai, UAE
           </motion.div>
 
           <h1
@@ -90,7 +79,7 @@ export default function Hero() {
             {roles.map((r, i) => (
               <span key={r} className="flex items-center gap-x-4">
                 {i > 0 && <span className="h-3.5 w-px bg-border" aria-hidden />}
-                <span className={i === 0 ? 'text-fg' : ''}>{r}</span>
+                <span>{r}</span>
               </span>
             ))}
           </motion.div>
@@ -103,7 +92,7 @@ export default function Hero() {
               Get in touch
               <ArrowRight className="h-4 w-4 transition-transform duration-300 group-hover:translate-x-1" />
             </a>
-            <a href="#automation" className="group inline-flex items-center text-sm font-medium text-fg">
+            <a href="#fullstack" className="group inline-flex items-center text-sm font-medium text-fg">
               <span className="relative">
                 See what I can do
                 <span className="absolute -bottom-1 left-0 h-px w-full origin-left scale-x-100 bg-accent transition-transform duration-300 ease-editorial group-hover:scale-x-0" />
@@ -113,8 +102,14 @@ export default function Hero() {
           </motion.div>
         </div>
 
-        {/* right — the face behind it */}
-        <motion.figure variants={rise} className="relative mx-auto w-full max-w-[380px] md:max-w-none">
+        {/* right — the face behind it (rotation lives in the variant: framer owns transform) */}
+        <motion.figure
+          variants={{
+            hidden: { opacity: 0, y: 28, rotate: 0 },
+            visible: { opacity: 1, y: 0, rotate: 2, transition: { duration: 0.9, ease: EASE } },
+          }}
+          className="relative mx-auto w-full max-w-[280px] md:max-w-[340px]"
+        >
           <div className="overflow-hidden rounded-2xl border border-border">
             <Image
               src="/me/headshot.png"
@@ -123,13 +118,9 @@ export default function Hero() {
               height={1440}
               priority
               className="h-auto w-full object-cover"
-              sizes="(max-width: 768px) 90vw, 440px"
+              sizes="(max-width: 768px) 70vw, 340px"
             />
           </div>
-          <figcaption className="mt-3 flex items-center justify-between text-xs text-muted">
-            <span>Carlos Mansour</span>
-            <span>Dubai · 2026</span>
-          </figcaption>
         </motion.figure>
       </motion.div>
 
@@ -140,7 +131,7 @@ export default function Hero() {
         className="absolute inset-x-0 bottom-7 mx-auto flex max-w-[1320px] items-center gap-2 px-6 text-xs text-muted md:px-10"
       >
         <ArrowDown className="h-3.5 w-3.5 animate-bounce" />
-        <span className="tracking-wide">What I can do, below</span>
+        <span className="tracking-wide">scroll</span>
       </motion.div>
     </section>
   )

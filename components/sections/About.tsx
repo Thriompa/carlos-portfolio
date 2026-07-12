@@ -25,14 +25,16 @@ export default function About() {
           className="mt-8 max-w-4xl font-display text-fg"
           style={{ fontSize: 'clamp(1.9rem, 3.6vw, 3.2rem)', lineHeight: 1.12, letterSpacing: '-0.02em' }}
         >
-          I build the whole thing myself — design, code, AI, launch.
-          Nothing gets lost <span className="text-accent">in a handoff.</span>
+          One idea in, a working system out. Design, code, AI, launch —
+          <span className="text-accent"> all from the same hands.</span>
         </motion.blockquote>
 
         <div className="mt-14 grid gap-12 md:grid-cols-[1.4fr_1fr] md:gap-20">
           <p className="max-w-xl text-lg leading-relaxed text-muted">
-            I taught myself to build, and I haven&apos;t stopped since — SaaS products, automation
-            systems, and AI video pipelines, shipped from Dubai for clients anywhere.
+            I taught myself to build, and in the last two years I&apos;ve shipped SaaS products,
+            landing pages, automations and AI tools people actually use. Because nothing gets handed
+            off, nothing gets lost — and I get to sweat the parts most people rush: the timing, the
+            empty states, the last five percent.
           </p>
 
           <dl className="space-y-0 self-start border-t border-border">
