@@ -56,9 +56,12 @@ export default function Hero() {
                     stroke="rgb(var(--c-accent))"
                     strokeWidth="2.5"
                     strokeLinecap="round"
-                    initial={{ pathLength: 0 }}
-                    animate={{ pathLength: 1 }}
-                    transition={{ duration: 1, delay: 0.9, ease: EASE }}
+                    initial={{ pathLength: 0, opacity: 0 }}
+                    animate={{ pathLength: 1, opacity: 1 }}
+                    transition={{
+                      pathLength: { duration: 1, delay: 0.9, ease: EASE },
+                      opacity: { duration: 0.01, delay: 0.9 },
+                    }}
                   />
                 </svg>
               </span>

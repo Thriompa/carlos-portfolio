@@ -12,6 +12,7 @@ const links = [
   { label: 'AI Video', href: '#video' },
   { label: 'Work', href: '#work' },
   { label: 'Book a call', href: '#book' },
+  { label: 'Contact', href: '#contact' },
 ]
 
 export const WHATSAPP_URL =

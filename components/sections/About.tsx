@@ -31,7 +31,7 @@ export default function About() {
 
         <div className="mt-14 grid gap-12 md:grid-cols-[1.4fr_1fr] md:gap-20">
           <p className="max-w-xl text-lg leading-relaxed text-muted">
-            I taught myself to build, and in the last two years I&apos;ve shipped SaaS products,
+            I&apos;m 13, self-taught, and in the last two years I&apos;ve shipped SaaS products,
             landing pages, automations, and AI videos people actually use. Nothing gets handed off,
             so nothing gets lost.
           </p>

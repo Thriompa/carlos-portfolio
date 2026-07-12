@@ -49,7 +49,7 @@ export default function AiAutomation() {
             whileInView={{ opacity: 1, y: 0, rotate: 2 }}
             viewport={{ once: true, margin: '-80px' }}
             transition={{ duration: 0.9, delay: 0.1, ease: EASE }}
-            className="mx-auto w-full max-w-[300px] overflow-hidden rounded-2xl border border-border md:max-w-[340px]"
+            className="mx-auto w-full max-w-[360px] overflow-hidden rounded-2xl border border-border md:max-w-[420px]"
           >
             <Image
               src="/me/n8n-workflow.png"
@@ -58,7 +58,7 @@ export default function AiAutomation() {
               height={1448}
               loading="lazy"
               className="h-auto w-full"
-              sizes="(max-width: 768px) 75vw, 340px"
+              sizes="(max-width: 768px) 85vw, 420px"
             />
           </motion.div>
         </div>

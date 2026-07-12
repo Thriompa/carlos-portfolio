@@ -17,10 +17,10 @@ const item = {
 // left → right. Every card is the SAME size (height = container, width from aspect),
 // object-cover so no frame ends up longer than the others. Middle sits highest.
 const frames = [
-  { src: '/me/video-yt.png', alt: 'AI YouTube video frame', left: '0%', top: '5%', rotate: -5, z: 10, delay: 0 },
-  { src: '/me/video-4.jpeg', alt: 'AI video frame', left: '18%', top: '0%', rotate: -2, z: 20, delay: 0.12 },
-  { src: '/me/video-ugc.png', alt: 'AI UGC ad frame', left: '36%', top: '7%', rotate: 2, z: 30, delay: 0.24 },
-  { src: '/me/video-product.jpg', alt: 'AI product shot frame', left: '54%', top: '13%', rotate: 5, z: 15, delay: 0.36 },
+  { src: '/me/video-yt.png', alt: 'AI YouTube video frame', left: '0%', top: '6%', h: '82%', rotate: -5, z: 10, delay: 0 },
+  { src: '/me/video-4.jpeg', alt: 'AI video frame', left: '18%', top: '2%', h: '82%', rotate: -2, z: 20, delay: 0.12 },
+  { src: '/me/video-ugc.png', alt: 'AI UGC ad frame', left: '38%', top: '-2%', h: '90%', rotate: 2, z: 30, delay: 0.24 },
+  { src: '/me/video-product.jpg', alt: 'AI product shot frame', left: '55%', top: '4%', h: '82%', rotate: 5, z: 15, delay: 0.36 },
 ]
 
 export default function AiVideo() {
@@ -59,8 +59,8 @@ export default function AiVideo() {
               whileInView={{ opacity: 1, y: 0, rotate: f.rotate }}
               viewport={{ once: true, margin: '-80px' }}
               transition={{ duration: 0.8, delay: f.delay, ease: EASE }}
-              className="absolute aspect-[4/5] h-[82%] overflow-hidden rounded-2xl border border-border shadow-2xl"
-              style={{ left: f.left, top: f.top, zIndex: f.z }}
+              className="absolute aspect-[4/5] overflow-hidden rounded-2xl border border-border shadow-2xl"
+              style={{ left: f.left, top: f.top, height: f.h, zIndex: f.z }}
             >
               <Image
                 src={f.src}
